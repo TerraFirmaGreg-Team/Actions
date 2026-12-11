@@ -87,7 +87,7 @@ runs:
     - name: "Client test"
       id: clienttest
       if: ${{ inputs.pack_artifact != '' }}
-      uses: headlesshq/mc-runtime-test@5.0.0
+      uses: headlesshq/mc-runtime-test@af8b81f4e032799ade629bb4f6082d9befd04162
       with:
         mc: ${{ inputs.mc_version }}
         modloader: ${{ inputs.loader_type }}

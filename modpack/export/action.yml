@@ -175,7 +175,7 @@ runs:
         ls -lh run/mods/game-exporter.jar
 
     - name: "Run live export"
-      uses: headlesshq/mc-runtime-test@5.0.0
+      uses: headlesshq/mc-runtime-test@af8b81f4e032799ade629bb4f6082d9befd04162
       env:
         EXPORT_OUTPUT_DIR: ${{ inputs.output_dir }}
         EXPORT_VERSION: ${{ steps.resolve.outputs.version }}

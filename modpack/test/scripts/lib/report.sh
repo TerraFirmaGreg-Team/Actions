@@ -67,11 +67,11 @@ log_excerpt() { # $1=file $2=max $3=[head] → prints "LABEL" line then excerpt 
 
 file_details() { # $1=dir $2=relpath $3=name $4=mclo env suffix $5=max $6=[errors_only|head]
   [ -s "$1/$2" ] || return 0
-  case "$6" in
+  case "${6:-}" in
     errors_only) grep -qE "$ERR_RE" "$1/$2" || return 0 ;;
   esac
   local out body label link="" var
-  out=$(log_excerpt "$1/$2" "$5" "$6")
+  out=$(log_excerpt "$1/$2" "$5" "${6:-}")
   label=${out%%$'\n'*}
   body=${out#*$'\n'}
   var="MCLOGS_${1^^}_$4"

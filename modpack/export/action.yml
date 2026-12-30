@@ -34,7 +34,7 @@ inputs:
     default: "TerraFirmaGreg-Team/Game-Exporter"
   exporter_version:
     required: false
-    default: "1.7.1"
+    default: "1.7.7"
   exporter_file:
     description: "Asset name or glob pattern (default Game-Exporter-<Platform>-*.jar)"
     required: false
